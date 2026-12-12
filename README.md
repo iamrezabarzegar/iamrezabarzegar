@@ -2,9 +2,7 @@
 
 B.Sc. student in Mechanical Engineering at Sharif University of Technology and undergraduate researcher in its Fluid Mechanics Lab. I work between computational fluid dynamics and scientific machine learning: I look for the places where a model that fits its training metric still violates the physics, and I build the checks that catch it.
 
-[Website](https://iamrezabarzegar.github.io) · [CV (PDF)](https://iamrezabarzegar.github.io/Reza-Barzegar-CV.pdf) · [ORCID](https://orcid.org/0009-0002-7472-6077) · [LinkedIn](https://www.linkedin.com/in/iamrezabarzegar) · reza.barzegar205@sharif.edu
-
-**Now:** a physics-informed recurrent simulator of two-droplet collision trained without solution data, and force-based eddy-viscosity fitting for separated RANS flows. Both are in progress.
+[Website](https://iamrezabarzegar.github.io) · [ORCID](https://orcid.org/0009-0002-7472-6077) · [LinkedIn](https://www.linkedin.com/in/iamrezabarzegar) · reza.barzegar205@sharif.edu
 
 #### Scientific machine learning
 
